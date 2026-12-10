@@ -1,6 +1,9 @@
 /*
 
+    if edge weight is 0 or 1 :
+    can use this to find shortest path
     01bfs
+    TC(node + edges)
     
 */
 #include <bits/stdc++.h>
