@@ -43,17 +43,17 @@ void djikstra(int sc_node){
 
 void solve() {
     cin >> n >> m;
-    g.clear() // For multiple testcases
+    g.clear(); // For multiple testcases
     g.resize(n+1);
     for(int i=0;i<m;i++){
         int a , b ,c ;
         cin >> a >> b >> c;
         g[a].push_back({b,c}); 
-        g[b].push_back({a,c}); 
+        //g[b].push_back({a,c}); 
     }
     djikstra(1);
     for(int i=1;i<=n;i++){
-        cout << i << " : "<<dis[i]<<endl;
+        cout<<dis[i]<<" ";
     }
 }
 
